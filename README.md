@@ -23,6 +23,8 @@ A curated list of awesome projects in the Harbor ecosystem.
 - [legacy-bench](https://github.com/Factory-AI/legacy-bench) - Evaluates agents on maintaining, debugging, and modernizing legacy code in COBOL, Java 7, Fortran, C, and Assembly
 - [SWE-Atlas](https://github.com/scaleapi/SWE-Atlas) - Evaluates agents on professional SWE tasks including codebase comprehension and test writing
 
+- [Deep Monkey Studio interlock handoff](https://github.com/fatasia/DeepMonkey-Studio/tree/0aea2e1c4cab3448b190af028f280b9e7f8357cd/research/harbor-interlock) - A synthetic industrial telemetry task that distinguishes a restart request from confirmed motor recovery.
+
 ## Training Datasets
 
 - [SWE-gen-Java](https://github.com/abundant-ai/SWE-gen-Java) - 1000 JVM tasks generated from 16 open-source GitHub repos using [SWE-gen](https://github.com/abundant-ai/SWE-gen)
