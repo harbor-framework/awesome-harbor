@@ -22,6 +22,7 @@ A curated list of awesome projects in the Harbor ecosystem.
 - [RuneBench](https://github.com/MaxBittker/RuneBench) - Measures agent ability to play RuneScape and complete tasks via TypeScript SDK
 - [legacy-bench](https://github.com/Factory-AI/legacy-bench) - Evaluates agents on maintaining, debugging, and modernizing legacy code in COBOL, Java 7, Fortran, C, and Assembly
 - [SWE-Atlas](https://github.com/scaleapi/SWE-Atlas) - Evaluates agents on professional SWE tasks including codebase comprehension and test writing
+- [Workgrade](https://github.com/WorkgradeAI/workgrade-benchmarks/tree/main/integrations/harbor) - Tests whether agents find the applicable record, calculate the quantity, and ask for help when approval is withdrawn
 
 ## Training Datasets
 
